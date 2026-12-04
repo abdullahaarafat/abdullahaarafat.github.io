@@ -25,6 +25,8 @@ Note: '<b><sup>\*</sup></b>' indicates equal contribution by the authors
 
 <h2>Conference Papers</h2>
 <ol reversed>
+  <li><strong>[DATE 2027]</strong> Md Nafis Tahmid Akhand, Abdur Rahman, Kewei Sha, <strong>Abdullah Al Arafat</strong>, and Md Rubel Ahmed. <a href="">TimeFence: Runtime Temporal Integrity Enforcement and Recovery in UAV Systems</a>, in <em>IEEE/ACM Design, Automation and Test in Europe <strong>(DATE)</strong>, pp. 1-7, 2027.
+    
   <li><span style="color:red">[CVPR 2026]</span> Mohaiminul Al Nahian, Abeer Almalky, Sabbir Ahmed, <strong>Abdullah Al Arafat</strong>, Mamshad Nayeem Rizve, and Adnan Siraj Rakin. <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Al_Nahian_Unleashing_Stealthy_Backdoor_Pandemic_by_Infecting_a_Single_Diffusion_Model_CVPR_2026_paper.pdf">Unleashing Stealthy Backdoor Pandemic by Infecting a Single Diffusion Model</a>, in <em>IEEE/CVF Computer Vision and Pattern Recognition Conference <strong>(CVPR)</strong>, pp. 34889-34899, 2026.</em></li>
   
   <li><span style="color:red">[RTAS 2026]</span> <strong>Abdullah Al Arafat</strong>, Kurt Wilson, Shareef Ahmed, and Zhishan Guo. <a href="https://abdullahaarafat.github.io//files/rtas2026.pdf">Supporting Mixed-Criticality and Mutually Exclusive Callback Groups in Multi-Thread ROS 2</a>, in <em>32nd IEEE Real-Time and Embedded Technology and Applications Symposium <strong>(RTAS)</strong>, pp. 373-385, 2026.</em></li>
