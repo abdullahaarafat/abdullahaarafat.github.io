@@ -66,6 +66,8 @@ Note: '<b><sup>\*</sup></b>' indicates equal contribution by the authors
 
 <h2>Other Publications (Short Papers, Workshops, Work-in-Progresses, etc.)</h2>
 <ol reversed>
+  <li><strong>[IEEE CARS'26]</strong> Sadat Shahriyar,  Shareef Ahmed, and <strong>Abdullah Al Arafat</strong>. <a href="https://www.cs.cityu.edu.hk/~nanguan/gairs/proceedings.pdf">Towards LLM-Assisted Mechanization of Real-Time Schedulability Analysis</a>, in <em>Generative AI for Real-Time Scheduling Research <strong>(GAIRS)</strong>, @RTSS, pp. 1--4, 2026.</em></li>
+  
   <li><strong>[IEEE CARS'26]</strong> Md Sanowar Hossain, <strong>Abdullah Al Arafat</strong>, Adnan Siraj Rakin, and Mohammad Jobayer Hossain. <a href="">Integrated Photonic Time-Multiplexed Reservoir Computing for Time Series Prediction</a>, in <em>the International Conference on Artificial Intelligence Applications and Innovations (AI²), IEEE Cyber Awareness and Research Symposium <strong>(IEEE CARS)</strong>, 2026.</em></li>
   
   <li><strong>[SEC 2026]</strong> Md Nafis Tahmid Akhand, Md Mahfuzul Haque Gazi, <strong>Abdullah Al Arafat</strong>, Kewei Sha, and Md Rubel Ahmed. <a href="">Short Paper: MAST: A Two-Stage Mission-Aware   Framework for Detecting Temporal Misalignment Attacks</a>, in <em>The Eleventh ACM/IEEE Symposium on Edge Computing <strong>(SEC)</strong>, 2026.</em></li>
